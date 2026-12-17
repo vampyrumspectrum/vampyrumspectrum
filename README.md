@@ -1,6 +1,6 @@
 <div align="center">
 
-![](https://komarev.com/ghpvc/?username=vampyrumspectrum&label=Children&color=000000)
+![](https://komarev.com/ghpvc/?username=vampyrumspectrum&label=CHILDREN_OF_THE_HEARTH&color=000000)
 </br>
 </br>
 
