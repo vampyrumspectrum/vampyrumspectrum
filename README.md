@@ -1,10 +1,10 @@
 <div align="center">
 
-![](https://komarev.com/ghpvc/?username=vampyrumspectrum&label=Dabloons&color=000000)
+![](https://komarev.com/ghpvc/?username=vampyrumspectrum&label=Children&color=000000)
 </br>
 </br>
 
-![](https://files.catbox.moe/gkgsvx.png)
+![](https://files.catbox.moe/oqrsl7.png)
 
 </br>
 
