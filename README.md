@@ -30,6 +30,6 @@
 
 [Pt-Friendships](https://github.com/pt-friendships) — Pony Town's best twins with [@bluevxmpire](https://github.com/bluevxmpire) 🧑‍🤝‍🧑
 
-[PT-of-Christmas](https://github.com/PT-OF-CHRISTMAS) — On the Nice List 🎄
+[PT-of-Christmas](https://github.com/PT-OF-CHRISTMAS) — On the Nice List 🎁
 
 </div>
